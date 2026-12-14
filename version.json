@@ -4,5 +4,7 @@
   "url": "https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0/ImageToolsPro_v2.0.exe",
   "download": "https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0/ImageToolsPro_v2.0.exe",
   "sha256": "7784ce0e71eb28f65da5fbe93d689af3c3c1ec5123710df108f3ac0d59ecc505",
-  "notes": "19 herramientas, aceleración automática por GPU y respaldo CPU, ocho motores de escalado, Asistente, recetas y exportación ICO multitamaño."
+  "notes": "Edición ligera · 19 herramientas y aceleración por GPU con respaldo CPU. Descarga modelos en Ajustes o elige la edición completa en GitHub.",
+  "full_download": "https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0/ImageToolsPro_v2.0_Completa.exe",
+  "full_sha256": "9b36c0520dbfac7759003c1f9338767569cd42b0d972954fc02817983435de63"
 }
