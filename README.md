@@ -14,6 +14,8 @@ Gratis · Portátil · IA local · GPU o CPU
 
 </div>
 
+[![Inicio de ImageToolsPro con Press Kit, favoritos y buscador de herramientas](capturas/Portada.png)](capturas/Portada.png)
+
 ## ¿Cuál descargo?
 
 Ambas ediciones tienen las mismas 19 herramientas. Solo necesitas un ejecutable.
@@ -39,9 +41,20 @@ Abre **Press Kit**, carga una foto y ajusta el encuadre. Elige hasta seis tamañ
 
 También puedes convertir, comprimir, vectorizar, extraer colores, editar curvas y limpiar metadatos.
 
+## Personaliza tu estudio
+
+En **Ajustes → Personalización visual** puedes elegir entre los temas **Astra** y **Océano**, cambiar el color de los iconos o sustituirlos por emojis.
+
+| Ajustes de apariencia | Inicio con iconos verde menta |
+|:---:|:---:|
+| [![Selector de tema, colores e iconos](capturas/Personalizar.png)](capturas/Personalizar.png) | [![Iconos verde menta en las tarjetas y los favoritos](capturas/Personalizado.png)](capturas/Personalizado.png) |
+
+Para conseguir el efecto de la derecha, elige el color **#37EFA9** en **Color de iconos** y pulsa **Guardar cambios**. Verás el resultado en las tarjetas de Inicio y en tus favoritos.
+
 ## Empieza en un minuto
 
-1. Elige una de las dos descargas para Windows x64. La primera apertura puede tardar mientras se descomprime el archivo.\n2. Ejecuta el archivo. No necesitas instalar Python ni Node.js.
+1. Elige una de las dos descargas para Windows x64. La primera apertura puede tardar mientras se descomprime el archivo.
+2. Ejecuta el archivo. No necesitas instalar Python ni Node.js.
 3. Pulsa **Ctrl + K** para buscar una herramienta, **Ctrl + V** para pegar una imagen o **Alt + R** para abrir tus recetas.
 
 Tus imágenes se procesan en el equipo. Si hay una GPU compatible, la app intenta usarla. Si falla, reintenta con CPU. En **Ajustes → Modelos de escalado** puedes probar cada modelo. El historial local se puede borrar o desactivar.
@@ -55,6 +68,8 @@ Tus imágenes se procesan en el equipo. Si hay una GPU compatible, la app intent
 - Run eight local upscaling engines with automatic GPU selection and CPU fallback.
 - Remove backgrounds, save batch recipes, compare edits and export social media kits.
 - Create multi-resolution Windows icons, make GIFs and check photos for GPS metadata.
+
+Choose Astra or Océano in **Ajustes → Personalización visual**, tint the icons or switch to emoji. [See the settings and mint-green example](#personaliza-tu-estudio).
 
 Images stay on your computer. [Light](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0/ImageToolsPro_v2.0.exe) includes starter models and lets you download more in Settings. [Full](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0/ImageToolsPro_v2.0_Completa.exe) includes all 14 upscaling variants and background removal for offline use. If the app helps you, **give it a Star** or [share feedback](https://github.com/shadowcatnew/ImageToolsPro/issues).
 
