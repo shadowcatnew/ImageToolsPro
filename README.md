@@ -22,8 +22,8 @@ Ambas ediciones tienen las mismas 19 herramientas. Solo necesitas un ejecutable.
 
 | Windows x64 | Descarga | Modelos de IA |
 |---|---:|---|
-| [**Ligera**](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.1/ImageToolsPro_v2.0.1.exe) | 209 MiB | FSRCNN ×2/3/4, LapSRN ×2 y U²-Net. Descarga los que quieras desde Ajustes → Modelos de escalado. |
-| [**Completa**](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.1/ImageToolsPro_v2.0.1_Completa.exe) | 481 MiB | Los ocho motores con las 14 variantes de escalado y U²-Net. Lista para trabajar sin conexión desde el primer uso. |
+| [**Ligera**](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.1/ImageToolsPro_v2.0.1.exe) | 209 MiB | Puedes quitar fondos y ampliar fotos desde el primer uso. Descarga más opciones en Ajustes cuando las necesites. |
+| [**Completa**](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.1/ImageToolsPro_v2.0.1_Completa.exe) | 481 MiB | Incluye todas las opciones para ampliar fotos y quitar fondos. Lista para trabajar sin conexión desde el primer uso. |
 
 La actualización desde la edición anterior apunta a la ligera. Si quieres todos los modelos incluidos, descarga la completa manualmente.
 
@@ -34,16 +34,16 @@ Abre **Press Kit**, carga una foto y ajusta el encuadre. Elige hasta seis tamañ
 | Quiero… | Abre | Qué puedes hacer |
 |---|---|---|
 | Preparar fotos de productos | **Flujos** | Quita el fondo, ajusta el tamaño y añade una marca de agua a todo un lote. Guarda la receta para la próxima vez. |
-| Recuperar detalle | **Escalar con IA** | Elige entre ocho motores, amplía de ×2 a ×8 y compara el resultado con el original. |
-| Crear un icono de Windows | **Crear iconos** | Genera un ICO con ocho resoluciones o un kit con favicon y PNG. |
-| Revisar una foto antes de compartirla | **Asistente** | Inspecciona la nitidez, el ruido, el peso y las etiquetas GPS. Aplica los ajustes a una copia. |
+| Recuperar detalle | **Escalar con IA** | Amplía una foto pequeña y compara el resultado con el original. |
+| Crear un icono de Windows | **Crear iconos** | Usa una imagen como icono de una carpeta o de tu página web. |
+| Revisar una foto antes de compartirla | **Asistente** | Comprueba si la foto está borrosa o incluye tu ubicación. Aplica los ajustes a una copia. |
 | Preparar una animación | **Crear GIF** | Combina imágenes o selecciona los primeros segundos de un vídeo. |
 
-También puedes convertir, comprimir, vectorizar, extraer colores, editar curvas y limpiar metadatos.
+También puedes cambiar el formato de una foto, reducir su peso y descubrir sus colores principales.
 
 ## Personaliza tu estudio
 
-**Nuevo en la 2.0.1** · Elige tu propia imagen de fondo y ajusta la transparencia de las tarjetas del 10 % al 90 %.
+Elige tu propia imagen de fondo y ajusta la transparencia de las tarjetas del 10 % al 90 %.
 
 [![Fondo personalizado con tarjetas al 25 % de transparencia](capturas/Fondo-2.0.1.png)](capturas/Fondo-2.0.1.png)
 
@@ -51,7 +51,7 @@ Para reproducir este efecto, abre **Ajustes → Personalización visual → Fond
 
 ¿Prefieres que la imagen conserve sus proporciones? Usa **Ajustada**. También puedes centrarla a tamaño original o repetirla en **Mosaico**. Mantén el archivo en la misma ubicación para que la app lo encuentre al iniciar.
 
-En **Ajustes → Personalización visual** puedes elegir entre los temas **Astra** y **Océano**, cambiar el color de los iconos o sustituirlos por emojis.
+En **Ajustes → Personalización visual** puedes elegir entre los temas **Clásico** y **Océano**, cambiar el color de los iconos o sustituirlos por emojis.
 
 | Ajustes de apariencia | Inicio con iconos verde menta |
 |:---:|:---:|
@@ -77,9 +77,9 @@ Tus imágenes se procesan en el equipo. Si hay una GPU compatible, la app intent
 - Remove backgrounds, save batch recipes, compare edits and export social media kits.
 - Create multi-resolution Windows icons, make GIFs and check photos for GPS metadata.
 
-Set a custom wallpaper and adjust card transparency from 10% to 90%. Choose Astra or Océano in **Ajustes → Personalización visual**, tint the icons or switch to emoji. [See the settings and mint-green example](#personaliza-tu-estudio).
+Set a custom wallpaper and adjust card transparency from 10% to 90%. Choose Clásico or Océano in **Ajustes → Personalización visual**, tint the icons or switch to emoji. [See the settings and mint-green example](#personaliza-tu-estudio).
 
-Images stay on your computer. [Light](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.1/ImageToolsPro_v2.0.1.exe) includes starter models and lets you download more in Settings. [Full](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.1/ImageToolsPro_v2.0.1_Completa.exe) includes all 14 upscaling variants and background removal for offline use. If the app helps you, **give it a Star** or [share feedback](https://github.com/shadowcatnew/ImageToolsPro/issues).
+Images stay on your computer. [Light](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.1/ImageToolsPro_v2.0.1.exe) includes starter models and lets you download more in Settings. [Full](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.1/ImageToolsPro_v2.0.1_Completa.exe) includes all enlargement options and background removal for offline use. If the app helps you, **give it a Star** or [share feedback](https://github.com/shadowcatnew/ImageToolsPro/issues).
 
 ---
 
