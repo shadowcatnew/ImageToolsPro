@@ -1,10 +1,10 @@
 {
-  "version": "2.0.1",
-  "version_code": 22,
-  "url": "https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.1/ImageToolsPro_v2.0.1.exe",
-  "download": "https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.1/ImageToolsPro_v2.0.1.exe",
-  "sha256": "9e2b6604599e540e425b82c3025ffdc6802e4bd4ed752e90e636137234a50ea1",
-  "notes": "Fondos personalizados en cuatro modos y transparencia de tarjetas corregida. Descarga ligera por defecto. Edición completa en GitHub.",
-  "full_download": "https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.1/ImageToolsPro_v2.0.1_Completa.exe",
-  "full_sha256": "9da0ce98105f518bd9ccff4d0a8d9ea71555acb46ba3851396a75fac29aace5b"
+  "version": "2.0.2",
+  "version_code": 23,
+  "url": "https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.2/ImageToolsPro_v2.0.2.exe",
+  "download": "https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.2/ImageToolsPro_v2.0.2.exe",
+  "sha256": "698ee817b4fef20854c2674108b276e3738d3db5d2977d959adab2443d480f29",
+  "notes": "Descripciones más claras para las 19 herramientas, tema Clásico y nombres de archivo más fáciles de reconocer.",
+  "full_download": "https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.2/ImageToolsPro_v2.0.2_Completa.exe",
+  "full_sha256": "4f8e234273d05a928475cd1f1388a0b74b2093f47a9149104ced5908d0922a80"
 }

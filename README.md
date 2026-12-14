@@ -4,13 +4,13 @@
 
 **19 herramientas para editar imágenes en tu PC**
 
-[![Descargar para Windows](https://img.shields.io/badge/Descargar_Ligera_x64-v2.0.1-7c3aed?style=for-the-badge)](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.1/ImageToolsPro_v2.0.1.exe)
-[![Completa](https://img.shields.io/badge/Descargar_Completa_x64-v2.0.1-087f85?style=for-the-badge)](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.1/ImageToolsPro_v2.0.1_Completa.exe)
+[![Descargar para Windows](https://img.shields.io/badge/Descargar_Ligera_x64-v2.0.2-7c3aed?style=for-the-badge)](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.2/ImageToolsPro_v2.0.2.exe)
+[![Completa](https://img.shields.io/badge/Descargar_Completa_x64-v2.0.2-087f85?style=for-the-badge)](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.2/ImageToolsPro_v2.0.2_Completa.exe)
 [![Estrellas](https://img.shields.io/github/stars/shadowcatnew/ImageToolsPro?style=for-the-badge&color=f5ba37)](https://github.com/shadowcatnew/ImageToolsPro/stargazers)
 
 Gratis · Portátil · IA local · GPU o CPU
 
-[Qué hay de nuevo](https://github.com/shadowcatnew/ImageToolsPro/releases/tag/v2.0.1) · [English](#english) · [Informar de un problema](https://github.com/shadowcatnew/ImageToolsPro/issues)
+[Qué hay de nuevo](https://github.com/shadowcatnew/ImageToolsPro/releases/tag/v2.0.2) · [English](#english) · [Informar de un problema](https://github.com/shadowcatnew/ImageToolsPro/issues)
 
 </div>
 
@@ -22,8 +22,8 @@ Ambas ediciones tienen las mismas 19 herramientas. Solo necesitas un ejecutable.
 
 | Windows x64 | Descarga | Modelos de IA |
 |---|---:|---|
-| [**Ligera**](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.1/ImageToolsPro_v2.0.1.exe) | 209 MiB | Puedes quitar fondos y ampliar fotos desde el primer uso. Descarga más opciones en Ajustes cuando las necesites. |
-| [**Completa**](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.1/ImageToolsPro_v2.0.1_Completa.exe) | 481 MiB | Incluye todas las opciones para ampliar fotos y quitar fondos. Lista para trabajar sin conexión desde el primer uso. |
+| [**Ligera**](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.2/ImageToolsPro_v2.0.2.exe) | 209 MiB | Puedes quitar fondos y ampliar fotos desde el primer uso. Descarga más opciones en Ajustes cuando las necesites. |
+| [**Completa**](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.2/ImageToolsPro_v2.0.2_Completa.exe) | 481 MiB | Incluye todas las opciones para ampliar fotos y quitar fondos. Lista para trabajar sin conexión desde el primer uso. |
 
 La actualización desde la edición anterior apunta a la ligera. Si quieres todos los modelos incluidos, descarga la completa manualmente.
 
@@ -71,7 +71,7 @@ Tus imágenes se procesan en el equipo. Si hay una GPU compatible, la app intent
 
 ## English
 
-**ImageToolsPro is a free, portable suite of 19 image tools for 64-bit Windows.** [Download the EXE](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.1/ImageToolsPro_v2.0.1.exe), open it and press **Ctrl + K** to find a tool. The current interface is in Spanish.
+**ImageToolsPro is a free, portable suite of 19 image tools for 64-bit Windows.** [Download the EXE](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.2/ImageToolsPro_v2.0.2.exe), open it and press **Ctrl + K** to find a tool. The current interface is in Spanish.
 
 - Run eight local upscaling engines with automatic GPU selection and CPU fallback.
 - Remove backgrounds, save batch recipes, compare edits and export social media kits.
@@ -79,7 +79,7 @@ Tus imágenes se procesan en el equipo. Si hay una GPU compatible, la app intent
 
 Set a custom wallpaper and adjust card transparency from 10% to 90%. Choose Clásico or Océano in **Ajustes → Personalización visual**, tint the icons or switch to emoji. [See the settings and mint-green example](#personaliza-tu-estudio).
 
-Images stay on your computer. [Light](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.1/ImageToolsPro_v2.0.1.exe) includes starter models and lets you download more in Settings. [Full](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.1/ImageToolsPro_v2.0.1_Completa.exe) includes all enlargement options and background removal for offline use. If the app helps you, **give it a Star** or [share feedback](https://github.com/shadowcatnew/ImageToolsPro/issues).
+Images stay on your computer. [Light](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.2/ImageToolsPro_v2.0.2.exe) includes starter models and lets you download more in Settings. [Full](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0.2/ImageToolsPro_v2.0.2_Completa.exe) includes all enlargement options and background removal for offline use. If the app helps you, **give it a Star** or [share feedback](https://github.com/shadowcatnew/ImageToolsPro/issues).
 
 ---
 
