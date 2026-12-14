@@ -4,7 +4,8 @@
 
 **19 herramientas para editar imágenes en tu PC**
 
-[![Descargar para Windows](https://img.shields.io/badge/Descargar_para_Windows_x64-v2.0-7c3aed?style=for-the-badge)](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0/ImageToolsPro_v2.0.exe)
+[![Descargar para Windows](https://img.shields.io/badge/Descargar_Ligera_x64-v2.0-7c3aed?style=for-the-badge)](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0/ImageToolsPro_v2.0.exe)
+[![Completa](https://img.shields.io/badge/Descargar_Completa_x64-v2.0-087f85?style=for-the-badge)](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0/ImageToolsPro_v2.0_Completa.exe)
 [![Estrellas](https://img.shields.io/github/stars/shadowcatnew/ImageToolsPro?style=for-the-badge&color=f5ba37)](https://github.com/shadowcatnew/ImageToolsPro/stargazers)
 
 Gratis · Portátil · IA local · GPU o CPU
@@ -12,6 +13,17 @@ Gratis · Portátil · IA local · GPU o CPU
 [Qué hay de nuevo](https://github.com/shadowcatnew/ImageToolsPro/releases/tag/v2.0) · [English](#english) · [Informar de un problema](https://github.com/shadowcatnew/ImageToolsPro/issues)
 
 </div>
+
+## ¿Cuál descargo?
+
+Ambas ediciones tienen las mismas 19 herramientas. Solo necesitas un ejecutable.
+
+| Windows x64 | Descarga | Modelos de IA |
+|---|---:|---|
+| [**Ligera**](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0/ImageToolsPro_v2.0.exe) | 209 MiB | FSRCNN ×2/3/4, LapSRN ×2 y U²-Net. Descarga los que quieras desde Ajustes → Modelos de escalado. |
+| [**Completa**](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0/ImageToolsPro_v2.0_Completa.exe) | 481 MiB | Los ocho motores con las 14 variantes de escalado y U²-Net. Lista para trabajar sin conexión desde el primer uso. |
+
+La actualización desde la edición anterior apunta a la ligera. Si quieres todos los modelos incluidos, descarga la completa manualmente.
 
 ## De una foto a un kit listo para publicar
 
@@ -29,8 +41,7 @@ También puedes convertir, comprimir, vectorizar, extraer colores, editar curvas
 
 ## Empieza en un minuto
 
-1. [Descarga ImageToolsPro_v2.0.exe](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0/ImageToolsPro_v2.0.exe) para Windows de 64 bits. Incluye FSRCNN, LapSRN ×2 y U²-Net. Descarga los demás modelos en Ajustes antes de utilizarlos. La primera apertura puede tardar mientras se descomprime.
-2. Ejecuta el archivo. No necesitas instalar Python ni Node.js.
+1. Elige una de las dos descargas para Windows x64. La primera apertura puede tardar mientras se descomprime el archivo.\n2. Ejecuta el archivo. No necesitas instalar Python ni Node.js.
 3. Pulsa **Ctrl + K** para buscar una herramienta, **Ctrl + V** para pegar una imagen o **Alt + R** para abrir tus recetas.
 
 Tus imágenes se procesan en el equipo. Si hay una GPU compatible, la app intenta usarla. Si falla, reintenta con CPU. En **Ajustes → Modelos de escalado** puedes probar cada modelo. El historial local se puede borrar o desactivar.
@@ -45,7 +56,7 @@ Tus imágenes se procesan en el equipo. Si hay una GPU compatible, la app intent
 - Remove backgrounds, save batch recipes, compare edits and export social media kits.
 - Create multi-resolution Windows icons, make GIFs and check photos for GPS metadata.
 
-Images stay on your computer. The portable download includes the runtime and starter models. Download additional models in Settings. If the app helps you, **give it a Star** or [share feedback](https://github.com/shadowcatnew/ImageToolsPro/issues).
+Images stay on your computer. [Light](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0/ImageToolsPro_v2.0.exe) includes starter models and lets you download more in Settings. [Full](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0/ImageToolsPro_v2.0_Completa.exe) includes all 14 upscaling variants and background removal for offline use. If the app helps you, **give it a Star** or [share feedback](https://github.com/shadowcatnew/ImageToolsPro/issues).
 
 ---
 
