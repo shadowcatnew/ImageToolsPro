@@ -1,55 +1,52 @@
+<div align="center">
+
 # ImageToolsPro
-Suite de herramientas de imagen gratuita y 100% local para artistas.
 
-_**Características y funciones de la aplicación:**_
+**19 herramientas para editar imágenes en tu PC**
 
-**-Convertir:**   Transforma imágenes, vídeos y SVG a varios formatos (JPG, PNG, WebP, etc.) o extrae fotogramas.
+[![Descargar para Windows](https://img.shields.io/badge/Descargar_para_Windows_x64-v2.0-7c3aed?style=for-the-badge)](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0/ImageToolsPro_v2.0.exe)
+[![Estrellas](https://img.shields.io/github/stars/shadowcatnew/ImageToolsPro?style=for-the-badge&color=f5ba37)](https://github.com/shadowcatnew/ImageToolsPro/stargazers)
 
-**-Comprimir:**   Reduce el tamaño exacto del archivo degradando calidad, con vista previa y lupa en tiempo real.
+Gratis · Portátil · IA local · GPU o CPU
 
-**-Imagen a Vector:**   Convierte imágenes ráster a SVG (en blanco y negro o color).
+[Qué hay de nuevo](https://github.com/shadowcatnew/ImageToolsPro/releases/tag/v2.0) · [English](#english) · [Informar de un problema](https://github.com/shadowcatnew/ImageToolsPro/issues)
 
-**-Pulir Bordes:**   Aplica anti-aliasing para suavizar contornos sin desenfocar el interior.
+</div>
 
-**-Paleta de Colores:**   Extrae los tonos principales (hasta 256) y los exporta a CSS o JSON.
+## De una foto a un kit listo para publicar
 
-**-Marca de Agua:**   Añade texto personalizado (único o en mosaico) a varias imágenes a la vez.
+Abre **Press Kit**, carga una foto y ajusta el encuadre. Elige hasta seis tamaños y guarda un ZIP con las imágenes para tu perfil, publicaciones, historias y portadas.
 
-**-Redimensionar:**   Ajusta tamaño, resolución y parámetros de impresión (DPI/CMYK) en lote.
+| Quiero… | Abre | Qué puedes hacer |
+|---|---|---|
+| Preparar fotos de productos | **Flujos** | Quita el fondo, ajusta el tamaño y añade una marca de agua a todo un lote. Guarda la receta para la próxima vez. |
+| Recuperar detalle | **Escalar con IA** | Elige entre ocho motores, amplía de ×2 a ×8 y compara el resultado con el original. |
+| Crear un icono de Windows | **Crear iconos** | Genera un ICO con ocho resoluciones o un kit con favicon y PNG. |
+| Revisar una foto antes de compartirla | **Asistente** | Inspecciona la nitidez, el ruido, el peso y las etiquetas GPS. Aplica los ajustes a una copia. |
+| Preparar una animación | **Crear GIF** | Combina imágenes o selecciona los primeros segundos de un vídeo. |
 
-**-Limpiar EXIF:**   Revisa y elimina metadatos por categorías (GPS, fecha, ICC, etc.).
+También puedes convertir, comprimir, vectorizar, extraer colores, editar curvas y limpiar metadatos.
 
-**-Vista Redes:**   Adapta y previsualiza imágenes según las medidas de distintas plataformas sociales.
+## Empieza en un minuto
 
-**-Optimizar GIF:**   Reduce el peso de animaciones ajustando colores, escala, FPS o fotogramas.
+1. [Descarga ImageToolsPro_v2.0.exe](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0/ImageToolsPro_v2.0.exe) para Windows de 64 bits. Incluye FSRCNN, LapSRN ×2 y U²-Net. Descarga los demás modelos en Ajustes antes de utilizarlos. La primera apertura puede tardar mientras se descomprime.
+2. Ejecuta el archivo. No necesitas instalar Python ni Node.js.
+3. Pulsa **Ctrl + K** para buscar una herramienta, **Ctrl + V** para pegar una imagen o **Alt + R** para abrir tus recetas.
 
-**-Press Kit:**   Genera de forma guiada un paquete de recursos gráficos (avatar, banner, iconos, etc.).
+Tus imágenes se procesan en el equipo. Si hay una GPU compatible, la app intenta usarla. Si falla, reintenta con CPU. En **Ajustes → Modelos de escalado** puedes probar cada modelo. El historial local se puede borrar o desactivar.
 
-**-Escalar con IA local:**   Aumenta la resolución ($\times 2$ a $\times 8$) sin conexión a internet mediante FSRCNN.
+> ⭐ **¿Te ahorró tiempo ImageToolsPro?** Pulsa **Star** arriba en GitHub para ayudar a otros creadores a descubrir la aplicación. También puedes [invitarme a un café](https://paypal.me/shadowcatnew).
 
+## English
 
-_ENGLISH_
+**ImageToolsPro is a free, portable suite of 19 image tools for 64-bit Windows.** [Download the EXE](https://github.com/shadowcatnew/ImageToolsPro/releases/download/v2.0/ImageToolsPro_v2.0.exe), open it and press **Ctrl + K** to find a tool. The current interface is in Spanish.
 
-Application Features and Functions:
+- Run eight local upscaling engines with automatic GPU selection and CPU fallback.
+- Remove backgrounds, save batch recipes, compare edits and export social media kits.
+- Create multi-resolution Windows icons, make GIFs and check photos for GPS metadata.
 
-**-Convert:**   Transform images, videos, and SVGs to various formats (JPG, PNG, WebP, etc.) or extract frames.
+Images stay on your computer. The portable download includes the runtime and starter models. Download additional models in Settings. If the app helps you, **give it a Star** or [share feedback](https://github.com/shadowcatnew/ImageToolsPro/issues).
 
-**-Compress:**   Reduce the exact file size while degrading quality, with real-time preview and zoom.
+---
 
-**-Image to Vector:**   Convert raster images to SVG (black and white or color).
-
-**-Smooth Edges:**   Apply anti-aliasing to smooth edges without blurring the interior.
-
-**-Color Palette:**   Extract primary colors (up to 256) and export them to CSS or JSON.
-
-**-Watermark:**   Add custom text (single or tiled) to multiple images at once.
-
-**-Resize: Adjust size, resolution, and print parameters (DPI/CMYK) in batches.
-
-**-Clean EXIF:**   Review and remove metadata by category (GPS, date, ICC, etc.). -Network View: Adapts and previews images according to the dimensions of different social media platforms.
-
-**-Optimize GIFs:**   Reduces the file size of animations by adjusting colors, scale, FPS, or frame rate.
-
-**-Press Kit:**  Generates a package of graphic resources (avatar, banner, icons, etc.) with guided instructions.
-
-**-Local AI Scale:**   Increases resolution ($\times 2$ a $\times 8$) offline using FSRCNN.
+Este repositorio distribuye ejecutables, documentación y datos de actualización. El código de la aplicación no se publica aquí.
